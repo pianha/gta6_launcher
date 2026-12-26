@@ -1,8 +1,11 @@
 # gta6_launcher
 
+### Larpcity
 - https://git.larpcity.xyz/larpcity/larp/releases
 
-## https://darner.app/
+### Darner
+- https://darner.app/
 - https://git.gtahub.st/TrustNo1/Darner
 
-- https://github.com/skuza-oss/vodka/releases
+### skuza vodka
+- https://git.gtahub.st/github/git.vodka.build--skuza--vodka/releases
